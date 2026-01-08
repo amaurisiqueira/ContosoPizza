@@ -1,0 +1,9 @@
+Sales Summary
+----------------------------
+Total Sales: $2,821,700.00
+
+Details:
+
+  january.txt: $760,590.00
+  febrary.txt: $950,000.00
+  march.txt: $1,111,110.00
